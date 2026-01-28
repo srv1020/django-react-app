@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: three-tier-app
+data:
+  DJANGO_SETTINGS_MODULE: notesapp.settings
+  DB_HOST: postgres
+  DB_PORT: "5432"
